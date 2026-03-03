@@ -2,14 +2,15 @@
 
 ## Sobre o Projeto
 
-Framework de automação de testes E2E utilizando **Playwright** com **BDD (Behavior Driven Development)** para o site [Automation Exercise](https://automationexercise.com/).
+Framework de automação de testes **End-to-End** utilizando **Playwright** com **TypeScript** para o site [Automation Exercise](https://automationexercise.com/).
 
-## 📚 Índice
+Os testes são organizados em camadas **Smoke** e **Regression**, seguindo o padrão **Page Object Model (POM)** com uso de **Fixtures** customizadas do Playwright.
 
-- [Home](Home)
+## 📚 Páginas da Wiki
+
 - [Arquitetura do Projeto](Arquitetura-do-Projeto)
 - [Como Executar](Como-Executar)
-- [Casos de Teste](Casos-de-Teste)
+- [Casos de Teste - Automation Exercise](Casos-de-Teste-Automation-Exercise)
 - [Casos de Teste Customizados](Casos-de-Teste-Customizados)
 - [Convenções e Padrões](Convenções-e-Padrões)
 
@@ -17,13 +18,13 @@ Framework de automação de testes E2E utilizando **Playwright** com **BDD (Beha
 
 | Tecnologia | Finalidade |
 |---|---|
-| Playwright | Framework de automação de testes |
-| Cucumber/Gherkin | BDD - Escrita de cenários |
-| TypeScript | Linguagem de programação |
-| Page Object Model | Padrão de design |
+| [Playwright](https://playwright.dev/) | Framework de automação E2E |
+| [TypeScript](https://www.typescriptlang.org/) | Linguagem de programação |
+| Page Object Model | Padrão de design para organização |
+| Fixtures | Injeção de dependências (Page Objects) |
 
 ## 🔗 Links Úteis
 
 - [Automation Exercise - Site Alvo](https://automationexercise.com/)
 - [Automation Exercise - Test Cases](https://automationexercise.com/test_cases)
-- [Playwright Docs](https://playwright.dev/)
+- [Playwright Docs](https://playwright.dev/docs/intro)
